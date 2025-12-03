@@ -1,0 +1,356 @@
+fileFormatVersion: 2
+guid: 931cd72f1736c9d49be1b16504ef6f8c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 339
+        width: 150
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 10, w: 24}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42c893fa6ac6d564895a0e10b475d930
+      internalID: -759834015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 337
+        width: 144
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 6, y: 0, z: 0, w: 24}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49943c7968233a8469764b66b59e32fa
+      internalID: -742409145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 335
+        width: 140
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 2, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ff8a574355adb4baecd915ea839f96
+      internalID: -1462555436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 183
+        width: 144
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 5, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99fa3111931478d49a856e4d9ed5e700
+      internalID: -356828728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 180
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5382163, y: 0.5465103}
+      border: {x: 15, y: 2, z: 1, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aa7ee8fc2e3be94582a415406f723c5
+      internalID: -1810418267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 182
+        width: 141
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 2, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ded68a74e5b34a41b1a5220a61c797c
+      internalID: -615795145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 30
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 4, w: 7}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84711a2bd908b9f449a07b6ece3ad8be
+      internalID: -182716915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 0
+        width: 145
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 26, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d1836fa285937d40b292d285f2e582e
+      internalID: -1926255660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 30
+        width: 145
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 4, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3e739badbdab3d4fb1a47ac2a362ff7
+      internalID: -812039560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8f2082096cfd8d24b9dd408089a579ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":15.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_0: -759834015
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_1: -2133274586
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_10: -270397632
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_11: -598786546
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_12: -356828728
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_13: -1810418267
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_14: -615795145
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_15: -45693065
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_16: -1020603478
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_17: 226592679
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_18: 1129917649
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_19: -1343071246
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_2: -742409145
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_20: -182716915
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_21: -1926255660
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_22: -812039560
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_23: -1931987667
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_24: -349946742
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_25: 1212560507
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_3: -1462555436
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_4: 1436323120
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_5: 637661181
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_6: 1647625840
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_7: -870265784
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_8: 581846036
+      dark-set-game-stone-button-elements-progress-bar-bright-different-forms-buttons-games-app_1150-39977-removebg-preview_9: -241676204
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,4 @@
+repository "Eternal Rush/Eternal Rush@7971940223471@cloud"
+  path "/"
+    br "/main"
+    co "/main"

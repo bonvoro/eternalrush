@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 792b7983a476cdd42aea97aad1b07508
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - player: {instanceID: 0}
+  - coinPrefab: {instanceID: 0}
+  - obstacleSingleJumpPrefab: {instanceID: 0}
+  - obstacleSlidePrefab: {instanceID: 0}
+  - obstacleDoubleJumpPrefab: {instanceID: 0}
+  - carPrefab: {instanceID: 0}
+  - sidewalkPrefab: {instanceID: 0}
+  - slowTimePrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
